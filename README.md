@@ -1,8 +1,3 @@
-<!-- imported-from-upstream -->
-**Originally created by [@MarkusPfundstein](https://github.com/MarkusPfundstein) in [MarkusPfundstein/mcp-obsidian](https://github.com/MarkusPfundstein/mcp-obsidian).** Imported under the **MIT** license with the original commit history, license, and credits preserved.
-
----
-
 # MCP server for Obsidian
 
 MCP server to interact with Obsidian via the Local REST API community plugin.
